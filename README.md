@@ -1,9 +1,3 @@
-Perfect — here’s a **`README.md`** designed for your *Clean Code* repo.
-It’s structured to look professional on GitHub, engage readers, and make them want to follow your notes and posts.
-It also fits your series approach (chapter summaries + LinkedIn + X posts).
-
----
-
 # 📘 Clean Code — A Developer’s Reading Journey
 
 > “**Clean code always looks like it was written by someone who cares.**” — Robert C. Martin
