@@ -57,15 +57,3 @@ Clean code is craft: it must be written, read, and maintained. There will always
 ### Why this matters (short)
 
 Small, consistent care yields large benefits: fewer bugs, easier onboarding, better design decisions. Clean code is visible professionalism.
-
----
-
-## Your Notes (captured from your reading)
-
-- “God is in the details”
-- “Honesty in small things is not a small thing.”
-- Small sloppy details dispel the charm of the whole.
-- “An ounce of prevention is worth a pound of cure.”
-- Names need care; design is continuous.
-- Consistent indentation correlates with lower bug density.
-- Chapter 1 emphasizes that code is unavoidable, craft needs knowledge + work, and clean code = readable + tested + cared for.
